@@ -51,6 +51,11 @@ this.onload = async ()=>{
       *TALISSA SKIP CONSTANT
       ********************************************/
     const skipBtn = document.querySelector('#skipword'); // skip button
+
+     /********************************************
+      *TALISSA USERNAME CONSTANT
+    ********************************************/
+     const usernameInput = document.querySelector("#username");
     // Add an event listener to listen to keyboard type.
     let langs = [];
     getLanguages().then((data)=>{
@@ -220,12 +225,12 @@ this.onload = async ()=>{
             typeWordP.blur();
             timerP.setAttribute("class","blink");
             randomWordP.classList.add("blink");
-            allRecords.push( {time: timerRecorded, word:typed });
+            allRecords.push( {time: timerRecorded, word:typed, user: usernameInput.value }); "Player" // **TALISSA - uses player if no input});
             allRecords.sort((a, b) => a.time - b.time);
             allRecordsOL.innerHTML = "";
             allRecords.forEach(element => {
                 const li = document.createElement("li");
-                li.textContent = `${element.time}s (${element.word})`;
+                li.textContent = `${element.time}s (${element.word}) - ${element.user}`; // ** TALISSA, USER ADDED
                 allRecordsOL.appendChild(li);
             });
             timerRecorded = startTime = 0;
@@ -274,5 +279,3 @@ this.onload = async ()=>{
 
 
     
-
- 
