@@ -92,7 +92,11 @@ this.onload = async ()=>{
           skipBtn.addEventListener('click', ()=>{
             penalize();
             startGame();
-        });
+    });
+    })
+    .catch((whyRejected) => {
+        console.warn(whyRejected);
+        alert(whyRejected);
     });
     /**
      * Add the radios to the page.
@@ -153,7 +157,7 @@ this.onload = async ()=>{
     // ==============================
     function increaseLevel() {
         level++; // increase level +1
-        nbWordInput.value = parseInt(nbWordInput.value) + 1; // more 1+ word
+        nbWordInput.value = parseInt(nbWordInput.value) + 1; // more 1+ letter
         lengthInput.value = parseInt(lengthInput.value) + 1; // 1+ word length
         levelP.textContent = "Level: " + level; // show the increased level on the screen
     }
