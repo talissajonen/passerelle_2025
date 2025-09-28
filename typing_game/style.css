@@ -1,21 +1,29 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
 body {
-    background: #000;
-    color: #fff;
+    background: #fff; /* * background color changed */
+    color: #000; /* * text color changed */
     font-family: 'Press Start 2P', cursive;
-    /* text-align: center; */
+    text-align: center;  /* * centralized text */
     padding: 50px;
 }
 
-h1 {
+/* h1 {
     font-size: 2em;
     color: #00ff00;
     text-shadow: 2px 2px 4px #000;
     animation: flicker 1.5s infinite alternate;
-}
+}*/
 
-@keyframes flicker {
+.title { /* *new */
+   font-size: 2em;
+   color: #000; /* * text color */
+   text-shadow: none; /* * no shadows */
+   animation: none; /* * no flicker */
+ } 
+
+
+/* @keyframes flicker {
     0% {
         opacity: 1;
     }
@@ -25,15 +33,15 @@ h1 {
     100% {
         opacity: 1;
     }
-}
+}*/
 
 #timer {
-    font-family: 'Press Start 2P', cursive;
-    font-size: 1.5em;
-    color: #ff0000;
+   /* font-family: 'Press Start 2P', cursive; */
+    font-size: 1.2em; /* *smaller font size */
+    color: #000;  /* *text color */
 }
 
-.blink {
+/*  .blink {
     animation: blink 1s step-end infinite;
 }
 
@@ -41,7 +49,7 @@ h1 {
     50% {
         opacity: 0;
     }
-}
+} 
 
 .correct {
     color: #00ff00;
@@ -83,42 +91,60 @@ h1 {
         transform: scale(1);
         opacity: 1;
     }
-}
+}*/
 
 input, button {
     padding: 10px;
     margin: 10px;
-    border: none;
+    border: 1px solid #000; /* * simple border added*/
     border-radius: 5px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+   /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);*/
     transition: transform 0.2s, background-color 0.2s;
     font-family: 'Press Start 2P', cursive;
-    background-color: #333;
-    color: #fff;
+    background-color: #fff;  /* background color changed */
+    color: #000;  /* text color changed */
 }
 
-input:focus, button:focus {
+/* input:focus, button:focus {
     outline: none;
     transform: scale(1.05);
-}
+}*/
 
 button {
-    background-color: #00ff00;
-    color: #000;
+    background-color: #000; /* background color changed */
+    color: #fff; /* text color changed */
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #00cc00;
-    transform: scale(1.1);
+    background-color: #333; /* bg color changed */
+    transform: scale(1.05); /* scale changed */
+}
+ /* * new flexbox added */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* * align at the top */
+    gap: 20px; /* * column gap */
+    margin-top: 30px; /* * space under the title */
+}
+
+.item {
+    flex: 1; /* * dividing equally in 3 columns */
+    text-align: center; /* * centralizing the content inside the column */
+}
+
+.item p {
+    padding: 6px;
 }
 
 ol {
-    list-style: none;
-    padding: 0;
+    list-style: decimal; /* * simple numerated list added */
+    padding-left: 20px; /* * left padding added */
+    text-align: left; /* * align records to the left */
 }
 
-ol li {
+/* ol li {
     background: rgba(255, 255, 255, 0.1);
     margin: 5px 0;
     padding: 10px;
@@ -131,15 +157,15 @@ ol li:hover {
     transform: scale(1.05);
 }
 #startgame{
-    /*display: none;*/
+    /*display: none;
     display: inline-block;
 }
 .container {
-    display: flex; /* or inline-flex */
+    display: flex; /* or inline-flex 
     justify-content: center;
 }
 .item {
-    flex-grow: 4; /* default 0 */
+    flex-grow: 4; /* default 0 
 }
 .item p{
 padding: 6px;
@@ -149,5 +175,4 @@ padding: 6px;
   outline: none;
   border: none;
   box-shadow: none;
-}
-
+} */

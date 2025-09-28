@@ -5,7 +5,7 @@
         <script src="typing_game.js" defer></script>
     </head>
     <body>
-    <h1>Typing Game</h1>
+    <h1 class="title">Typing Game</h1> <!-- * -->
         <div class="container">
             <div class="settings item">
                 <h2>Settings</h2>
@@ -17,7 +17,7 @@
                 <input type="text" id="username" placeholder="Enter your name" value="Player"/><br/>
                 <div id="languages"></div>
             </div>
-            <div class="item">
+              <div class="game item"> <!-- * -->
                 <!-- here it show the level -->
                 <p id="level">Level: 1</p>
                 <p id="timer">time: 0.00s</p>
@@ -27,7 +27,7 @@
                 <p contenteditable="true" type="textarea" id="typedword">&nbsp;</p>
                 <p id="randomword">&nbsp;</p>
             </div>
-            <div  class="item">&nbsp;
+              <div class="records item"> <!-- * -->
                 <h2>Records</h2>
                     <ol id="allRecords"></ol>
             

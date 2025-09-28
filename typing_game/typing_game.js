@@ -3,15 +3,15 @@
  * You will make some changes to make it your own.
  * 
  * @todo :
- * - Load current api languages.                        -done 
+ * - Load current api languages.                          - done 
  *      1. Fetch the language list from the API <<<<<<
  *      2. Loop through it
  *      3. Create input buttons in the loop
  *      3. add the inputs in div id="languages" ()
  * - Add levels and auto increase word count and length. - done
  * - Add penalty when user skips word.                   - done
- * - Add username associated with the records.
- * - Improve display.
+ * - Add username associated with the records.           - done
+ * - Improve display.                                    - working on it
  */
 this.onload = async ()=>{
          /*********************************************
